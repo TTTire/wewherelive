@@ -1,0 +1,5 @@
+AMAP_IOS_KEY =
+AMAP_WEB_SERVICE_KEY =
+
+#include? "AMapKeys.xcconfig"
+

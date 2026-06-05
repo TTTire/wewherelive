@@ -1,0 +1,9 @@
+DerivedData*/
+build/
+.build/
+*.xcuserdata/
+*.xcuserstate
+*.moved-aside
+Pods/
+*.xcworkspace
+Config/AMapKeys.xcconfig

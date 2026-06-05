@@ -1,0 +1,5 @@
+// Copy this file to Config/AMapKeys.xcconfig and fill in real keys.
+// Config/AMapKeys.xcconfig is ignored by Git.
+AMAP_IOS_KEY = your-ios-key
+AMAP_WEB_SERVICE_KEY = your-web-service-key
+
